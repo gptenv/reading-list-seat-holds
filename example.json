@@ -1,0 +1,34 @@
+{
+  "request": {
+    "capacity": 30,
+    "windows": [
+      {
+        "class_id": "art",
+        "first_day": 1,
+        "last_day": 3,
+        "seats": 18
+      },
+      {
+        "class_id": "music",
+        "first_day": 3,
+        "last_day": 5,
+        "seats": 20
+      }
+    ]
+  },
+  "result": {
+    "peak_seats": 38,
+    "shortages": [
+      {
+        "first_day": 3,
+        "last_day": 3,
+        "seats_needed": 38,
+        "extra_seats": 8,
+        "classes": [
+          "art",
+          "music"
+        ]
+      }
+    ]
+  }
+}
